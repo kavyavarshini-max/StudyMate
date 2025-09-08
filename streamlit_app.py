@@ -53,6 +53,7 @@ def retrieve_top_k(query, chunks, index, k=3):
     results = [(chunks[i], float(s)) for i, s in zip(idxs[0], scores[0]) if i != -1]
     return results
 
+
 def try_ibm_answer(context_blocks, question):
     """Optional: generate an AI answer using IBM Watsonx (ModelInference)."""
     api_key = os.getenv("IBM_API_KEY")
